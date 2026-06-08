@@ -1,0 +1,141 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Georgia, 'Times New Roman', serif;
+  background: #f4f1eb;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+  color: #1a1a1a;
+}
+
+.page {
+  width: 100%;
+  max-width: 480px;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #e0dbd0;
+  border-radius: 12px;
+  padding: 2.5rem;
+}
+
+h1 {
+  font-size: 1.6rem;
+  font-weight: normal;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.4rem;
+}
+
+.subtitle {
+  font-size: 0.9rem;
+  color: #777;
+  margin-bottom: 2rem;
+  font-family: system-ui, sans-serif;
+}
+
+.field {
+  margin-bottom: 1.25rem;
+}
+
+.field label {
+  display: block;
+  font-size: 0.78rem;
+  font-family: system-ui, sans-serif;
+  color: #555;
+  margin-bottom: 5px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.field input,
+.field textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-family: system-ui, sans-serif;
+  color: #1a1a1a;
+  background: #fafaf8;
+  transition: border-color 0.15s;
+  outline: none;
+}
+
+.field input:focus,
+.field textarea:focus {
+  border-color: #888;
+  background: #fff;
+}
+
+.field textarea {
+  height: 110px;
+  resize: vertical;
+}
+
+/* ── Honeypot: completely hidden from real users ── */
+.honeypot {
+  opacity: 0;
+  position: absolute;
+  top: -9999px;
+  left: -9999px;
+  height: 0;
+  width: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+button[type="submit"] {
+  width: 100%;
+  margin-top: 0.5rem;
+  padding: 11px;
+  background: #1a1a1a;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-family: system-ui, sans-serif;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+button[type="submit"]:hover {
+  background: #333;
+}
+
+.feedback {
+  margin-top: 1rem;
+  padding: 10px 14px;
+  border-radius: 6px;
+  font-size: 0.88rem;
+  font-family: system-ui, sans-serif;
+}
+
+.feedback.success {
+  background: #eaf6f0;
+  color: #1a6b42;
+  border: 1px solid #b5ddc8;
+}
+
+.feedback.error {
+  background: #fdf0ed;
+  color: #8b2e1a;
+  border: 1px solid #f0b9ad;
+}
+
+.feedback.hidden {
+  display: none;
+}
+
+@media (max-width: 520px) {
+  .card {
+    padding: 1.75rem 1.25rem;
+  }
+}
